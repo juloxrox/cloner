@@ -1,0 +1,187 @@
+{
+  "theme": "DARK",
+  "archetype": "Archetype 5 (Luxury) + Linear Web3 Influences",
+  "brand_name": "Cloner",
+  "typography": {
+    "headings": {
+      "family": "Outfit, sans-serif",
+      "weight": "font-bold",
+      "tracking": "tracking-tighter",
+      "h1": "text-5xl sm:text-6xl md:text-7xl",
+      "h2": "text-4xl sm:text-5xl",
+      "h3": "text-2xl sm:text-3xl"
+    },
+    "body": {
+      "family": "Plus Jakarta Sans, sans-serif",
+      "weight": "font-light",
+      "size": "text-base md:text-lg",
+      "color": "text-gray-300"
+    },
+    "accent": {
+      "family": "Outfit, sans-serif",
+      "weight": "font-semibold",
+      "tracking": "tracking-[0.2em]",
+      "transform": "uppercase",
+      "size": "text-xs"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#08080A",
+      "secondary": "#121215",
+      "tertiary": "#1A1A1F"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A"
+    },
+    "accent": {
+      "electric_blue": "#2563EB",
+      "electric_blue_glow": "#60A5FA",
+      "purple": "#9333EA",
+      "purple_glow": "#C084FC"
+    },
+    "border": {
+      "default": "rgba(255, 255, 255, 0.1)",
+      "highlight": "rgba(255, 255, 255, 0.2)",
+      "active": "rgba(96, 165, 250, 0.5)"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10",
+    "glow_effects": "absolute rounded-full blur-[120px] opacity-20 pointer-events-none",
+    "tracing_beam": "relative before:absolute before:inset-0 before:p-[1px] before:bg-gradient-to-r before:from-blue-500 before:via-purple-500 before:to-transparent before:rounded-2xl before:-z-10",
+    "shadows": {
+      "glow_blue": "shadow-[0_0_30px_rgba(37,99,235,0.3)]",
+      "glow_purple": "shadow-[0_0_30px_rgba(147,51,234,0.3)]"
+    }
+  },
+  "layout_and_spacing": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "border_radius": {
+      "card": "rounded-2xl",
+      "button": "rounded-full",
+      "pill": "rounded-full"
+    }
+  },
+  "motion": {
+    "scroll_reveal": "initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, ease: 'easeOut' }}",
+    "hover_lift": "hover:-translate-y-1 hover:shadow-2xl transition-all duration-300",
+    "floating": "animate-[float_6s_ease-in-out_infinite]",
+    "pulsing_glow": "animate-[pulse_4s_cubic-bezier(0.4,0,0.6,1)_infinite]"
+  },
+  "components": {
+    "navigation": {
+      "type": "fixed_glass",
+      "classes": "fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-[#08080A]/80 border-b border-white/10 h-20 flex items-center"
+    },
+    "buttons": {
+      "primary": "bg-white text-black hover:bg-gray-200 px-6 py-3 rounded-full font-medium transition-all duration-300",
+      "secondary": "bg-white/5 border border-white/10 hover:bg-white/10 text-white px-6 py-3 rounded-full font-medium transition-all duration-300",
+      "gradient": "bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 shadow-[0_0_20px_rgba(37,99,235,0.4)]"
+    },
+    "cards": {
+      "bento_base": "bg-[#121215] border border-white/5 rounded-3xl p-8 relative overflow-hidden group",
+      "bento_hover": "hover:border-white/20 transition-colors duration-500"
+    }
+  },
+  "sections_blueprint": [
+    {
+      "name": "Navigation",
+      "elements": ["Logo (Cloner)", "Links (Features, Use Cases, Pricing, ROI)", "Primary CTA (Book a Call)"],
+      "test_ids": ["nav-home-link", "nav-cta-button"]
+    },
+    {
+      "name": "Hero",
+      "layout": "Two-column grid on desktop, single column mobile. Heavy typography left, floating UI mockup right.",
+      "content": {
+        "headline": "Scale Yourself. Not Your Schedule.",
+        "subheadline": "Create a hyper-realistic AI digital twin. Generate endless video content without ever stepping in front of a camera.",
+        "ctas": ["Clone Yourself (Calendly)", "Watch Demo"]
+      },
+      "visuals": "Dark gradient background (purple/blue blur). Right side: Floating glassmorphic cards showing a generic avatar generating a script, processing voice, etc."
+    },
+    {
+      "name": "Logo Marquee",
+      "content": "Trusted by top creators, founders, and executives.",
+      "style": "Low contrast, grayscale logos, slow infinite scroll."
+    },
+    {
+      "name": "Problem",
+      "layout": "3-column bento grid.",
+      "content": "Focus on 'The Creator Treadmill'. Card 1: Time spent filming. Card 2: Burnout. Card 3: Missed opportunities."
+    },
+    {
+      "name": "Solution / How It Works",
+      "layout": "4-step horizontal scroll or vertical timeline.",
+      "content": "1. Record 2 mins video. 2. Train voice model. 3. Type script. 4. Export 4K video."
+    },
+    {
+      "name": "Features Bento",
+      "layout": "8-card bento grid (mix of span-1 and span-2 cards).",
+      "content": ["Change Clothing", "Multi-lingual (40+ languages)", "Perfect Lip Sync", "Dynamic Backgrounds", "Voice Cloning", "Script Generator", "API Access", "4K Export"],
+      "style": "Cards with subtle inner glows and linear-style technical icons."
+    },
+    {
+      "name": "Before & After / Interactive ROI",
+      "layout": "Two sections. 1. Simple visual comparison of Time. 2. ROI Calculator.",
+      "components": "Shadcn Slider for 'Hours spent filming per week'. Auto-calculates 'Hours saved per year' and 'Potential Revenue gained'."
+    },
+    {
+      "name": "Showcase / Video Mockups",
+      "layout": "Carousel or Masonry grid.",
+      "content": "Visual representations of generated videos (using image placeholders styled as video players)."
+    },
+    {
+      "name": "Testimonials",
+      "layout": "Horizontal scrolling carousel.",
+      "content": "High-end portrait images + quotes about time saved and revenue generated.",
+      "style": "Glass cards."
+    },
+    {
+      "name": "Pricing",
+      "layout": "3-column grid.",
+      "content": "Starter (€990), Professional (€2500 - Highlighted with tracing beam), Authority (€5000+).",
+      "test_ids": ["pricing-starter-cta", "pricing-pro-cta", "pricing-authority-cta"]
+    },
+    {
+      "name": "FAQ",
+      "layout": "Narrow single column. Shadcn Accordion.",
+      "content": "Questions about copyright, security, setup time, revisions."
+    },
+    {
+      "name": "Final CTA",
+      "layout": "Full width, heavily stylized gradient background.",
+      "content": "Ready to duplicate your output?",
+      "style": "Massive typography, glowing button."
+    },
+    {
+      "name": "Footer",
+      "layout": "Multi-column grid.",
+      "content": "Logo, Links, Socials, Legal."
+    }
+  ],
+  "media": {
+    "images": {
+      "testimonial_1": "https://images.unsplash.com/photo-1769636929131-56dd60238266?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGVudHJlcHJlbmV1cnxlbnwwfHx8fDE3ODExNzYzNzZ8MA&ixlib=rb-4.1.0&q=85",
+      "testimonial_2": "https://images.unsplash.com/photo-1771898343647-bd979ad8cca5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGVudHJlcHJlbmV1cnxlbnwwfHx8fDE3ODExNzYzNzZ8MA&ixlib=rb-4.1.0&q=85",
+      "testimonial_3": "https://images.unsplash.com/photo-1737574821698-862e77f044c1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGVudHJlcHJlbmV1cnxlbnwwfHx8fDE3ODExNzYzNzZ8MA&ixlib=rb-4.1.0&q=85",
+      "showcase_studio": "https://images.unsplash.com/photo-1559523161-0fc0d8b38a7a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHxwb2RjYXN0JTIwc2V0dXAlMjBzdHVkaW98ZW58MHx8fHwxNzgxMTc2Mzc2fDA&ixlib=rb-4.1.0&q=85",
+      "showcase_mic": "https://images.unsplash.com/photo-1589903308904-1010c2294adc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxwb2RjYXN0JTIwc2V0dXAlMjBzdHVkaW98ZW58MHx8fHwxNzgxMTc2Mzc2fDA&ixlib=rb-4.1.0&q=85",
+      "logo_1": "https://images.pexels.com/photos/26576975/pexels-photo-26576975.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use pure HTML/Tailwind for marketing layout structures to maintain bento asymmetry, avoid standard Vercel generic looks.",
+    "Implement the 'Tracing Beam' on the 'Professional' pricing tier card.",
+    "Use Lucide-react for icons, specifically targeting minimalistic, technical icon styles.",
+    "Ensure all buttons, form elements, and interactive components have 'data-testid' attributes.",
+    "For the Interactive ROI calculator, use Shadcn 'Slider' component and update the output dynamically using React state.",
+    "Do NOT use 'Inter' for headings. Setup 'Outfit' via next/font/google or standard HTML imports.",
+    "Add global styles for custom glowing elements and custom animation keyframes (float, pulse) in index.css.",
+    "Ensure all media uses provided image URLs. Do NOT use standard placeholder image URLs."
+  ]
+}
